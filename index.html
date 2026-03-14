@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Canyon Treasure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Red Canyon Treasure</h1>
+    <div class="storyBox">
+    <img id="sceneImage" src="drycreek.jpg">
+    <div id="tooltip">It is the year 1867</div>
+    <p id="storyText">
+        You arrive in the dusty frontier town of Dry Creek after hearing rumors of a hidden gold mine in Red Canyon. Many treasure hunters have searched for it, but none have returned.
+        Your goal: Find the gold before the Red Vultures outlaw gang does.
+    </p>
+    <p id="storyText2"></p>
+    <p id="storyText3"></p>
+    <div class="buttons">
+        <button id="choice1Button">
+            Go to the Saloon to gather rumors.
+        </button>
+        <button id="choice2Button">
+            Visit the Sheriff’s Office to ask about the outlaw gang.
+        </button>
+    </div>
+    </div>
+    <hr>
+    <h2 id="headingtreasure">Treasure Inventory</h2>
+    <input id="treasureInput" placeholder="Type treasure (ex: gold)">
+    <button id="addTreasureButton">Add Treasure</button>
+    <button id="showInventoryButton">Show Inventory</button>
+    <ul id="inventoryList"></ul>
+    <hr>
+    <h2>Secret Ending</h2>
+    <p>Enter code for secret ending:</p>
+    <input id="secretCodeInput" placeholder="Enter code">
+    <button id="secretCodeButton">Submit Code</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
